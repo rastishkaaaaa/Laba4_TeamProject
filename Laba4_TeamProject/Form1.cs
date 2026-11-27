@@ -12,5 +12,10 @@ namespace Laba4_TeamProject
             Form2 f2 = new Form2();
             f2.Show();
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

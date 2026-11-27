@@ -21,5 +21,10 @@ namespace Laba4_TeamProject
         {
             this.Close();
         }
+
+        private void Form2_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

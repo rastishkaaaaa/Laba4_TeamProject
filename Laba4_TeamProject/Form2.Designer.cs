@@ -55,11 +55,13 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Yellow;
             ClientSize = new Size(278, 284);
             Controls.Add(label1);
             Controls.Add(button1);
             Name = "Form2";
-            Text = "Form2";
+            Text = "Форма, что бы её закрыть";
+            Load += Form2_Load;
             ResumeLayout(false);
             PerformLayout();
         }
